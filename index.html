@@ -299,7 +299,7 @@
 
         <div class="projects-carousel" id="projects-carousel" role="region" aria-roledescription="carousel" aria-label="Featured projects">
           <div class="carousel-toolbar">
-            <span class="carousel-counter" id="projects-carousel-counter">Showing 1&ndash;3 of 5</span>
+            <span class="carousel-counter" id="projects-carousel-counter">Showing 1&ndash;3 of 6</span>
             <div class="carousel-controls">
               <button class="carousel-btn" id="projects-prev-btn" type="button" data-direction="previous" aria-label="Previous projects" disabled>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
@@ -311,7 +311,42 @@
           </div>
 
           <div class="carousel-track" id="projects-carousel-track" tabindex="0" role="group" aria-label="Project slides">
-            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 5">
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 6">
+          <!-- Clickable Project Card: Kotoboshi -->
+          <article class="project-card" id="card-kotoboshi" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for Kotoboshi: Japanese Rarity Trivia &amp; Classroom Party Game">
+
+            <div class="project-card-header">
+              <span class="card-label">Web App &bull; React 18 &amp; Japanese NLP</span>
+            </div>
+
+            <h3 class="card-title">Kotoboshi (ことぼし): Japanese Rarity Trivia</h3>
+
+            <p class="project-card-desc">
+              Original Japanese-market rarity trivia and classroom team party web game built for everyday players and students ages 6&ndash;18+. Rewards obscure valid answers across 82 web-verified prompts with 4-script Japanese normalization, strict autocorrect, and original pixel art.
+            </p>
+
+            <div class="thesis-box" style="margin-bottom: 18px;">
+              <div class="thesis-title">Architecture Pipeline</div>
+              <div class="thesis-meta">Multi-Script NLP (wanakana) &rarr; Damerau-Levenshtein &rarr; JST Daily / Team Party &rarr; Firebase Hosting</div>
+            </div>
+
+            <div class="project-card-footer">
+              <div class="stack-tags">
+                <span class="stack-badge" data-tech="React">React 18</span>
+                <span class="stack-badge" data-tech="TypeScript">TypeScript</span>
+                <span class="stack-badge" data-tech="Tailwind">Tailwind CSS</span>
+                <span class="stack-badge" data-tech="TDD">Vitest (26 tests)</span>
+                <span class="stack-badge" data-tech="AI Agents">Multi-Agent QA</span>
+              </div>
+              <button class="btn btn-secondary btn-sm" type="button" aria-label="View project details">
+                <span>View Details</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+            </div>
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 6">
           <!-- Clickable Project Card: ZooGotchi S3 -->
           <article class="project-card" id="card-zoogotchi-s3" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for ZooGotchi S3: Standalone AI Virtual Pet &amp; Study Companion">
 
@@ -346,7 +381,7 @@
           </article>
 
             </div>
-            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 5">
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 6">
           <!-- Clickable Project Card: NeetCode Trainer -->
           <article class="project-card" id="card-neetcode-trainer" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for NeetCode Trainer: Google Doc Mode Interview Simulator &amp; Spaced Repetition Suite">
 
@@ -381,7 +416,7 @@
           </article>
 
             </div>
-            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 6">
           <!-- Clickable Project Card: CozyCart -->
           <article class="project-card" id="card-cozy-cart" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for CozyCart: Zero-Knowledge Shared Shopping &amp; Local Aisle Sorting">
 
@@ -416,7 +451,7 @@
           </article>
 
             </div>
-            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 6">
           <!-- Clickable Project Card (Compact Overview) -->
           <article class="project-card" id="card-pulse-bot" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for Pulse Bot: Market Scanner and Discord Alerts">
             <div class="project-card-header">
@@ -450,7 +485,7 @@
           </article>
 
             </div>
-            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
+            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="6 of 6">
           <!-- Clickable Project Card: Strahinja Audio Portfolio -->
           <article class="project-card" id="card-strahinja-portfolio" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open details for Game Audio Portfolio and Media Showcase Platform">
             <div class="project-card-header">
@@ -526,6 +561,108 @@
       </div>
     </div>
   </footer>
+
+  <!-- Project Details Modal Backdrop: Kotoboshi -->
+  <div class="project-modal-backdrop" id="kotoboshi-modal-backdrop" hidden></div>
+
+  <!-- Project Details Modal Dialog Wrapper: Kotoboshi -->
+  <div class="project-modal-wrapper" id="kotoboshi-modal" role="dialog" aria-modal="true" aria-labelledby="modal-kotoboshi-title" hidden>
+    <div class="project-modal-dialog">
+      <button class="project-modal-close" id="kotoboshi-modal-close" type="button" aria-label="Close dialog">&times;</button>
+
+      <div class="card-label" style="margin-bottom: 6px;">Web App &bull; React 18 &amp; Japanese NLP</div>
+      <h3 class="modal-title" id="modal-kotoboshi-title">Kotoboshi (ことぼし): Japanese Rarity Trivia &amp; Classroom Party Game</h3>
+
+      <p class="modal-intro">
+        Most trivia games only test recall in English or reward the most obvious answer. Kotoboshi (ことぼし) is an original Japanese-market rarity trivia and classroom team party web application built with React 18, TypeScript, Vite, and Tailwind CSS. Players earn higher altitude scores (50m&ndash;1,000m) for obscure valid answers across 82 web-fact-checked prompts spanning Japanese pop culture and school curricula for ages 6&ndash;18+, with instant multi-script normalization, strict typo autocorrect, and zero server tracking or accounts.
+      </p>
+
+      <div class="modal-section-title">Visual Showcase &amp; Interface</div>
+      <div class="project-modal-gallery">
+        <div class="modal-gallery-item full-width">
+          <a href="assets/images/kotoboshi/kotoboshi-daily-desktop.png" target="_blank" rel="noopener noreferrer" title="View high-resolution desktop daily challenge">
+            <img src="assets/images/kotoboshi/kotoboshi-daily-desktop.png" alt="Kotoboshi Desktop Daily Challenge Open-Air Starlit Sky UI" loading="lazy">
+            <div class="modal-gallery-caption">
+              <span>Open-Air Starlit Sky &bull; Daily 7-Prompt Challenge (きょうの7問)</span>
+              <span class="caption-tag">Open Full &rarr;</span>
+            </div>
+          </a>
+        </div>
+        <div class="modal-gallery-item">
+          <a href="assets/images/kotoboshi/kotoboshi-mobile.png" target="_blank" rel="noopener noreferrer" title="View 390px mobile responsive view">
+            <img src="assets/images/kotoboshi/kotoboshi-mobile.png" alt="Kotoboshi Mobile 390px Furigana and Input View" loading="lazy">
+            <div class="modal-gallery-caption">
+              <span>Mobile View (390px) &bull; Furigana &amp; Flick Input</span>
+              <span class="caption-tag">Open &rarr;</span>
+            </div>
+          </a>
+        </div>
+        <div class="modal-gallery-item">
+          <a href="assets/images/kotoboshi/kotoboshi-team-party.png" target="_blank" rel="noopener noreferrer" title="View classroom team party arena">
+            <img src="assets/images/kotoboshi/kotoboshi-team-party.png" alt="Kotoboshi Hanabi Team Party Arena and Teacher Controls" loading="lazy">
+            <div class="modal-gallery-caption">
+              <span>Classroom Team Party Arena (はなびチーム戦) &amp; Teacher Controls</span>
+              <span class="caption-tag">Open &rarr;</span>
+            </div>
+          </a>
+        </div>
+        <div class="modal-gallery-item full-width">
+          <a href="assets/images/kotoboshi/kotoboshi-classroom-hub.png" target="_blank" rel="noopener noreferrer" title="View ages 6-18 classroom learning hub">
+            <img src="assets/images/kotoboshi/kotoboshi-classroom-hub.png" alt="Kotoboshi Classroom Hub Ages 6-18 and 8 Categories" loading="lazy">
+            <div class="modal-gallery-caption">
+              <span>Ages 6&ndash;18+ Learning Hub (まなび・きょうしつ &bull; 82 Prompts)</span>
+              <span class="caption-tag">Open Full &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-section-title">Core Engineering Challenges</div>
+      <div class="thesis-box" style="margin-bottom: 20px;">
+        <div class="thesis-title">Japanese Input Normalization, Fair Scoring &amp; Classroom Ergonomics</div>
+        <div class="thesis-meta">
+          1. Multi-script Japanese matching: Treat Kanji, Hiragana, Katakana, Hepburn/Kunrei Romaji, full-width text, and pop-culture abbreviations identically while preventing premature Enter submits during IME conversion<br>
+          2. Strict typo autocorrect without false positives: Catch minor romaji transpositions and dakuten slips without accepting unrelated 1&ndash;3 character kana words<br>
+          3. Zero-cost kid-safe operation: Deliver instant (&lt;1ms) answer checking, deterministic JST daily seeds, and zero-PII classroom team play without runtime LLM bills or accounts
+        </div>
+      </div>
+
+      <div class="modal-section-title">Implementation Details</div>
+      <ul class="leadership-list" style="margin-bottom: 20px;">
+        <li><strong>4-Pass Japanese Normalizer &amp; IME Safety:</strong> Combines Unicode NFKC folding, <code>wanakana</code> conversion, Kunrei-shiki rules, and loose kana folding, followed by Optimal String Alignment (Damerau-Levenshtein) and dakuten/small-kana skeleton matching (strict thresholds: no fuzzy match on 1&ndash;2 chars, dakuten-only on 3 chars, dist &le; 1 on 4&ndash;6 chars, dist &le; 2 &amp; &ge; 0.78 similarity on 7+ chars). Guards all text inputs with <code>isComposing || keyCode === 229</code>.</li>
+        <li><strong>82 Web-Fact-Checked Prompts Across 8 Categories:</strong> Covers Japanese movies, Studio Ghibli, Weekly Shonen Jump, 1M+ YouTubers/VTubers, idols, J-POP, everyday Japan, language/kanji, history, all 47 prefectures, science, and school life, verified via parallel web-search fact-checking workflows.</li>
+        <li><strong>Deterministic Daily Engine &amp; 2&ndash;6 Team Party Arena:</strong> Seeds daily 7-prompt challenges from <code>Asia/Tokyo</code> dates via Mulberry32 PRNG, and powers a turn-based <code>SparklerFuse</code> party mode with cross-script duplicate rejection, rare-hit bonus lives, Teacher Pause, Blackboard Projector Mode, and Manual Answer Override.</li>
+        <li><strong>Original Pixel Art &amp; Synthesized Audio:</strong> Built custom 24&times;24 crisp-edge SVG pixel sprites (star mascot <code>ほしちゃん</code> and 6 Japanese craft team emblems) alongside a Web Audio API 8-bit Japanese Yo/In pentatonic synthesizer requiring zero external audio assets.</li>
+        <li><strong>Code-Split Build &amp; Multi-Agent QA:</strong> Configured Vite <code>manualChunks</code> to split prompt packs, React, and WanaKana cleanly with zero &gt;500 kB warnings, verified across 26 Vitest/React Testing Library tests and live desktop/mobile browser passes.</li>
+      </ul>
+
+      <div class="stack-cat-title" style="margin-bottom: 8px; font-size: 0.75rem;">Click a badge to feed the aquarium</div>
+      <div class="stack-tags" style="margin-bottom: 20px;">
+        <span class="stack-badge" data-tech="React">React 18</span>
+        <span class="stack-badge" data-tech="TypeScript">TypeScript</span>
+        <span class="stack-badge" data-tech="Tailwind">Tailwind CSS</span>
+        <span class="stack-badge" data-tech="Vite">Vite</span>
+        <span class="stack-badge" data-tech="TDD">Vitest (26 tests)</span>
+        <span class="stack-badge" data-tech="AI Agents">Multi-Agent QA</span>
+        <span class="stack-badge" data-tech="Cloud Firestore">Firebase Hosting</span>
+      </div>
+
+      <div class="modal-section-title">Project Links</div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px;">
+        <a href="https://kotoboshi-jp.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>Live Web Application &rarr;</span>
+        </a>
+        <a href="https://github.com/Dorrachai/kotoboshi" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          <span>GitHub Repository (Private) &rarr;</span>
+        </a>
+      </div>
+
+      <div class="thesis-box">
+        <div class="thesis-title">Deployment &amp; Status</div>
+        <div class="thesis-meta">Live production static web application hosted on Firebase Hosting (kotoboshi-jp.web.app) with zero backend tracking or PII. Open-source under MIT license.</div>
+      </div>
+    </div>
+  </div>
 
   <!-- Project Details Modal Backdrop: ZooGotchi S3 -->
   <div class="project-modal-backdrop" id="zoogotchi-s3-modal-backdrop" hidden></div>
@@ -1483,6 +1620,11 @@
     }
 
     const modalConfigs = [
+      {
+        cardId: 'card-kotoboshi',
+        modalId: 'kotoboshi-modal',
+        backdropId: 'kotoboshi-modal-backdrop'
+      },
       {
         cardId: 'card-zoogotchi-s3',
         modalId: 'zoogotchi-s3-modal',

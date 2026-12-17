@@ -1,5 +1,28 @@
 [
   {
+    "id": "kotoboshi",
+    "title": "Kotoboshi (ことぼし) - Japanese Rarity Trivia & Classroom Party Game",
+    "description": "Original Japanese-market rarity trivia and classroom team party web application designed for everyday players and students ages 6–18+. Combines an open-air starlit sky UI, 82 web-fact-checked prompts across 8 pop-culture and curriculum categories, a 4-pass multi-script Japanese normalizer with strict Damerau-Levenshtein + dakuten autocorrect, original non-animal pixel sprites, and synthesized Web Audio pentatonic SFX.",
+    "category": "web",
+    "featured": true,
+    "tags": ["React 18", "TypeScript", "Tailwind CSS", "Japanese NLP (wanakana)", "Web Audio API", "Vitest", "Firebase Hosting"],
+    "github": "https://github.com/Dorrachai/kotoboshi",
+    "demo": "https://kotoboshi-jp.web.app",
+    "screenshots": [
+      "assets/images/kotoboshi/kotoboshi-daily-desktop.png",
+      "assets/images/kotoboshi/kotoboshi-mobile.png",
+      "assets/images/kotoboshi/kotoboshi-team-party.png",
+      "assets/images/kotoboshi/kotoboshi-classroom-hub.png"
+    ],
+    "highlights": [
+      "4-pass multi-script Japanese normalizer matching Kanji, Hiragana, Katakana, Hepburn/Kunrei Romaji, and abbreviations, paired with length-calibrated Damerau-Levenshtein + dakuten autocorrect and IME composition guards (isComposing + keyCode 229)",
+      "Deterministic JST (Asia/Tokyo) 7-prompt daily challenge with rarity-inverted altitude scoring (50m–1,000m across 5 night-sky tiers), on-demand spoiler-free hints, and client-side streak persistence",
+      "2–6 team Hanabi Party arena featuring a live SparklerFuse timer, cross-script duplicate rejection, rare-hit bonus lives, and Teacher Controls (Pause, Blackboard Projector Mode, Manual Override) alongside an ages 6–18+ furigana Classroom Hub",
+      "Original 24x24 crisp-edge SVG pixel star mascot (ほしちゃん) and craft emblems paired with a dependency-free Web Audio API 8-bit Japanese Yo/In pentatonic synthesizer",
+      "Code-split Vite production bundle deployed to Firebase Hosting with zero >500 kB chunk warnings, validated by 26 Vitest/RTL tests and multi-agent web-grounded fact-checking workflows"
+    ]
+  },
+  {
     "id": "zoogotchi-s3",
     "title": "ZooGotchi S3 - Standalone AI Virtual Pet & Study Companion",
     "description": "Pocket-sized ESP32-S3 virtual pet and spaced-repetition academy built for the Waveshare 1.69\" touch LCD. Combines 18 species across 6 categories (15 permadeath real animals incl. West Indian Manatee + 3 cross-breedable Karimono lineages), a 106-card JLPT N4-N1 & NeetCode 150 SM-2 study engine, a 42 KB on-device BM25 RAG index, and a quantized INT4 Per-Layer Embedding micro-LLM trained locally with LoRA, GRPO, and SAPO.",
